@@ -1,0 +1,16 @@
+{
+  "name": "ts-oop-practice",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "task1": "tsx src/task1-library/index.ts",
+    "task2": "tsx src/task2-bank/index.ts",
+    "task3": "tsx src/task3-payroll/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
